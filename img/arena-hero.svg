@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 540" role="img" aria-labelledby="planTitle planDesc">
+  <title id="planTitle">Technische Draufsicht der MultiArena</title>
+  <desc id="planDesc">Grundriss auf 1 mal 1 Meter mit den fünf Bereichen Sport, Kultur, Technik, Grün und Treffpunkt.</desc>
+
+  <defs>
+    <filter id="plateShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0b1b3a" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f7f9fd"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6fd39b"/>
+      <stop offset="1" stop-color="#3fae6f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grundplatte -->
+  <rect x="40" y="40" width="440" height="440" rx="34" fill="url(#plate)" stroke="#dbe4f0" stroke-width="1.5" filter="url(#plateShadow)"/>
+  <text x="58" y="66" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#334155">MULTIARENA</text>
+  <text x="462" y="66" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#94a3b8">PLAN 01 · 1:100</text>
+
+  <!-- Innenfläche -->
+  <rect x="76" y="76" width="368" height="368" rx="24" fill="#f2f6fb"/>
+
+  <!-- Wege -->
+  <rect x="256" y="92" width="16" height="336" rx="8" fill="#e4ebf5"/>
+  <rect x="92" y="350" width="352" height="14" rx="7" fill="#e4ebf5"/>
+
+  <!-- Kultur -->
+  <g>
+    <rect x="92" y="92" width="164" height="92" rx="14" fill="#f3edff" stroke="#e2d6ff" stroke-width="1.2"/>
+    <text x="104" y="110" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3" fill="#7c5cd6">KULTUR</text>
+    <rect x="116" y="126" width="116" height="38" rx="6" fill="#b9a3f7"/>
+    <rect x="116" y="156" width="116" height="8" rx="3" fill="#8b5cf6"/>
+    <circle cx="136" cy="121" r="3.2" fill="#fbbf24"/>
+    <circle cx="174" cy="119" r="3.2" fill="#fbbf24"/>
+    <circle cx="212" cy="121" r="3.2" fill="#fbbf24"/>
+    <path d="M196 132v14m0 0a4 4 0 1 0 4 4" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M196 132l10-3" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Technik -->
+  <g>
+    <rect x="272" y="92" width="172" height="118" rx="14" fill="#e8f3ff" stroke="#d3e7fb" stroke-width="1.2"/>
+    <text x="284" y="110" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3" fill="#2f7cc4">TECHNIK</text>
+    <rect x="288" y="122" width="140" height="74" rx="8" fill="#d3e9ff" stroke="#9fccf3" stroke-width="1.2"/>
+    <path d="M302 146h20v-12h26M302 164h34v10h24M372 140h26v18h18" fill="none" stroke="#5aa4e0" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="348" cy="134" r="3.2" fill="#2f7cc4"/>
+    <circle cx="360" cy="174" r="3.2" fill="#2f7cc4"/>
+    <circle cx="372" cy="140" r="3.2" fill="#2f7cc4"/>
+    <rect x="392" y="148" width="30" height="20" rx="4" fill="#173a5e"/>
+    <rect x="396" y="153" width="7" height="4" rx="1" fill="#4ade80"/>
+    <rect x="406" y="153" width="11" height="4" rx="1" fill="#4ade80" opacity="0.6"/>
+    <rect x="396" y="161" width="15" height="3" rx="1" fill="#93c5fd" opacity="0.8"/>
+  </g>
+
+  <!-- Sport -->
+  <g>
+    <rect x="92" y="200" width="164" height="150" rx="14" fill="#e6f9ee" stroke="#cfefdd" stroke-width="1.2"/>
+    <text x="104" y="218" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3" fill="#2b8b57">SPORT</text>
+    <rect x="106" y="230" width="136" height="104" rx="10" fill="url(#track)"/>
+    <rect x="118" y="242" width="112" height="80" rx="5" fill="#8fe0b2"/>
+    <g fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.85">
+      <rect x="118" y="242" width="112" height="80" rx="5"/>
+      <path d="M174 242v80"/>
+      <circle cx="174" cy="282" r="13"/>
+      <rect x="118" y="264" width="14" height="36"/>
+      <rect x="216" y="264" width="14" height="36"/>
+    </g>
+    <rect x="112" y="272" width="5" height="20" rx="2" fill="#ffffff"/>
+    <rect x="231" y="272" width="5" height="20" rx="2" fill="#ffffff"/>
+    <circle cx="174" cy="282" r="3.2" fill="#ffffff"/>
+  </g>
+
+  <!-- Grün / Nachhaltigkeit -->
+  <g>
+    <rect x="272" y="226" width="172" height="124" rx="14" fill="#e6f8f2" stroke="#cdeee4" stroke-width="1.2"/>
+    <text x="284" y="244" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3" fill="#1f8a72">GRÜN</text>
+    <!-- Solarpanel -->
+    <g transform="translate(348 262) rotate(-14)">
+      <rect x="0" y="0" width="34" height="22" rx="2" fill="#8fc9f5" stroke="#4f9bd4" stroke-width="1.4"/>
+      <rect x="38" y="0" width="34" height="22" rx="2" fill="#8fc9f5" stroke="#4f9bd4" stroke-width="1.4"/>
+      <path d="M0 11h72M17 0v22M55 0v22" stroke="#5da8dd" stroke-width="1"/>
+    </g>
+    <path d="M376 290v14" stroke="#7a8a9c" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Baum -->
+    <rect x="299" y="306" width="6" height="20" rx="3" fill="#8a5a34"/>
+    <circle cx="302" cy="300" r="17" fill="#5cb87d"/>
+    <circle cx="291" cy="308" r="11" fill="#74c98f"/>
+    <circle cx="312" cy="308" r="10" fill="#4aa76b"/>
+    <!-- Sonne -->
+    <circle cx="324" cy="258" r="7" fill="#fbbf24"/>
+  </g>
+
+  <!-- Treffpunkt -->
+  <g>
+    <rect x="92" y="366" width="352" height="62" rx="14" fill="#fff2e6" stroke="#ffe1c7" stroke-width="1.2"/>
+    <text x="104" y="384" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3" fill="#c26a1a">TREFFPUNKT</text>
+    <!-- Brunnen -->
+    <circle cx="260" cy="400" r="12" fill="#bfe3f7" stroke="#8cc9e8" stroke-width="1.4"/>
+    <circle cx="260" cy="400" r="4" fill="#6fb6dd"/>
+    <!-- Bänke -->
+    <g fill="#e0a86e">
+      <rect x="150" y="396" width="34" height="5" rx="2.5"/>
+      <rect x="150" y="405" width="34" height="4" rx="2"/>
+      <rect x="340" y="396" width="34" height="5" rx="2.5"/>
+      <rect x="340" y="405" width="34" height="4" rx="2"/>
+    </g>
+    <!-- Menschen -->
+    <g>
+      <circle cx="200" cy="396" r="4" fill="#f08a5d"/><rect x="197" y="401" width="6" height="10" rx="3" fill="#f08a5d"/>
+      <circle cx="216" cy="404" r="4" fill="#5aa9e6"/><rect x="213" y="409" width="6" height="9" rx="3" fill="#5aa9e6"/>
+      <circle cx="306" cy="398" r="4" fill="#8b5cf6"/><rect x="303" y="403" width="6" height="9" rx="3" fill="#8b5cf6"/>
+      <circle cx="322" cy="406" r="4" fill="#4caf7d"/><rect x="319" y="411" width="6" height="8" rx="3" fill="#4caf7d"/>
+    </g>
+  </g>
+
+  <!-- Bemaßung -->
+  <g stroke="#b9c6d8" stroke-width="1.4" fill="none">
+    <path d="M76 504h368"/>
+    <path d="M76 496v16M444 496v16"/>
+    <path d="M76 504l7-4M76 504l7 4M444 504l-7-4M444 504l-7 4"/>
+  </g>
+  <text x="260" y="526" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="0.6" fill="#6e7c92">1,00 m × 1,00 m</text>
+</svg>

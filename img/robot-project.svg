@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 170">
+  <defs>
+    <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e0e0e6"/>
+    </linearGradient>
+    <linearGradient id="armG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbdbe1"/>
+      <stop offset="1" stop-color="#b9b9c2"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="70" cy="160" rx="46" ry="9" fill="#000000" opacity="0.14"/>
+
+  <line x1="70" y1="26" x2="70" y2="12" stroke="#0a7cf0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="70" cy="10" r="5" fill="#0a7cf0"/>
+  <circle cx="68" cy="8" r="2" fill="#9be8ff"/>
+
+  <rect x="40" y="26" width="60" height="52" rx="16" fill="url(#bodyG)" stroke="#d7d7dd" stroke-width="2"/>
+  <ellipse cx="51" cy="39" rx="13" ry="16" fill="url(#gloss)" transform="rotate(-20 51 39)"/>
+
+  <circle cx="34" cy="52" r="4" fill="#b7b7bf"/>
+  <circle cx="106" cy="52" r="4" fill="#b7b7bf"/>
+
+  <rect x="50" y="42" width="40" height="22" rx="11" fill="#10152b"/>
+  <rect x="58" y="50" width="8" height="6" rx="3" fill="#7ce4ff"/>
+  <rect x="70" y="50" width="8" height="6" rx="3" fill="#7ce4ff"/>
+  <rect x="64" y="56" width="4" height="2.5" rx="1.25" fill="#7ce4ff"/>
+
+  <rect x="55" y="78" width="10" height="8" rx="2" fill="#c9c9d0"/>
+
+  <rect x="38" y="86" width="64" height="42" rx="18" fill="url(#bodyG)" stroke="#d7d7dd" stroke-width="2"/>
+  <rect x="70" y="98" width="36" height="9" rx="4.5" fill="#0a7cf0"/>
+  <rect x="70" y="112" width="36" height="9" rx="4.5" fill="#10152b"/>
+  <circle cx="52" cy="126" r="8" fill="#10152b"/>
+  <circle cx="52" cy="126" r="4" fill="#7ce4ff"/>
+
+  <rect x="14" y="100" width="13" height="34" rx="6.5" fill="url(#armG)"/>
+  <circle cx="20.5" cy="138" r="6" fill="#b7b7bf"/>
+  <rect x="113" y="100" width="13" height="34" rx="6.5" fill="url(#armG)"/>
+  <circle cx="119.5" cy="138" r="6" fill="#b7b7bf"/>
+
+  <rect x="47" y="128" width="17" height="18" rx="6" fill="url(#armG)"/>
+  <rect x="76" y="128" width="17" height="18" rx="6" fill="url(#armG)"/>
+  <rect x="45" y="143" width="21" height="9" rx="4.5" fill="#b7b7bf"/>
+  <rect x="74" y="143" width="21" height="9" rx="4.5" fill="#b7b7bf"/>
+</svg>

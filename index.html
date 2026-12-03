@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Junior – MultiArena | zdi-Science League 2026/2027</title>
+    <meta name="description" content="Team Multi Junior aus Solingen baut die MultiArena für die zdi-Science League 2026/2027: Sport, Kultur, Technik, Nachhaltigkeit und Miteinander auf 1 × 1 Meter.">
+    <link rel="icon" href="img/multi-mark.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2026-12e">
+</head>
+<body>
+
+    <!-- symbole -->
+    <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+        <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3c2.5 3 2.5 6 0 9s-2.5 6 0 9M3 12c3-2.5 6-2.5 9 0s6 2.5 9 0"/></symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24"><path d="M12 3v12"/><circle cx="9" cy="18" r="3"/><path d="M12 6c3 0 5-2 7-1v4c-2-1-4 1-7 1"/></symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+        <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 2 1 4 2 4 0-8 6-11 12-12"/><path d="M6 20c2-6 6-9 12-10"/></symbol>
+        <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14c2 .7 3 2.7 3 6"/></symbol>
+        <symbol id="i-field" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9" ry="5.5"/><path d="M12 6.5v11M8 8.2v7.6M16 8.2v7.6"/></symbol>
+        <symbol id="i-stage" viewBox="0 0 24 24"><path d="M4 20h16M6 20V9h12v11M9 9V6h6v3"/><circle cx="12" cy="14" r="2"/></symbol>
+        <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 8h4M7 11h7"/></symbol>
+        <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21V9M12 9C12 5 9 3 5 3c0 4 3 6 7 6zM12 13c0-3 2.5-4.5 6-4.5 0 3-2.5 4.5-6 4.5z"/></symbol>
+        <symbol id="i-plaza" viewBox="0 0 24 24"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3 19c0-2.8 2.2-5 5-5s5 2.2 5 5M11 19c0-2.8 2.2-5 5-5s5 2.2 5 5"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></symbol>
+        <symbol id="i-tools" viewBox="0 0 24 24"><path d="M3 21l6-6M14 4l6 6M9 9l6 6M4 14l6 6M14 4l-4 4M20 10l-4 4"/><path d="M14 4l6 6-4 4-6-6z"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></symbol>
+        <symbol id="i-pen" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 0 0 0 18M3 12h18"/><path d="M5 6.5c4 2.5 10 2.5 14 0M5 17.5c4-2.5 10-2.5 14 0"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M8 11h8M8 14.5h5"/></symbol>
+        <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5c0 3-2 5-5 5s-5-2-5-5z"/><path d="M7 6H4v2c0 2 1.5 3 3 3M17 6h3v2c0 2-1.5 3-3 3M12 14v4M8 21h8M9 18h6"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+    </svg>
+
+    <canvas id="topoCanvas" class="topo-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- ===== NAV ===== -->
+    <nav class="nav glass" id="nav">
+        <div class="nav__inner">
+            <a href="#top" class="nav__logo" aria-label="Multi Junior – Startseite">
+                <span>Multi&nbsp;Junior</span>
+            </a>
+            <ul class="nav__links">
+                <li><a href="#infos">Infos</a></li>
+                <li><a href="#projekt">Projekt</a></li>
+                <li><a href="#arena">Arena</a></li>
+                <li><a href="#spieltage">Spieltage</a></li>
+                <li><a href="#updates">Logbuch</a></li>
+                <li><a href="#liga">Liga</a></li>
+            </ul>
+            <div class="nav__btns">
+                <a href="https://mint-community.de/scienceleague/" class="btn btn--primary btn--nav" target="_blank" rel="noopener noreferrer">Zur Liga <span aria-hidden="true">↗</span></a>
+                <button class="nav__burger" id="navBurger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navMobile">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <div class="nav__mobile" id="navMobile">
+            <ul class="nav__mobile-links">
+                <li><a href="#infos">Infos</a></li>
+                <li><a href="#projekt">Projekt</a></li>
+                <li><a href="#arena">Arena</a></li>
+                <li><a href="#bausteine">Bausteine</a></li>
+                <li><a href="#spieltage">Spieltage</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#updates">Logbuch</a></li>
+                <li><a href="#liga">Liga &amp; Preise</a></li>
+                <li><a href="#vergleich">Vergleich</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">Offizielle Liga ↗</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== TICKER / MARQUEE ===== -->
+    <div class="ticker">
+        <div class="marquee">
+            <div class="marquee__track">
+                <p class="marquee__group">
+                    <span class="ticker__dot" aria-hidden="true"></span>
+                    <strong>Dabei:</strong> Multi Junior ist für 2026/2027 angemeldet
+                    <span class="ticker__sep" aria-hidden="true">·</span>
+                    <span class="ticker-countdown">Countdown lädt …</span>
+                    <span class="ticker__sep" aria-hidden="true">·</span>
+                    <a href="#spieltage">Spielplan <span aria-hidden="true">›</span></a>
+                </p>
+                <p class="marquee__group" aria-hidden="true">
+                    <span class="ticker__dot" aria-hidden="true"></span>
+                    <strong>Dabei:</strong> Multi Junior ist für 2026/2027 angemeldet
+                    <span class="ticker__sep" aria-hidden="true">·</span>
+                    <span class="ticker-countdown">Countdown lädt …</span>
+                    <span class="ticker__sep" aria-hidden="true">·</span>
+                    <a href="#spieltage" tabindex="-1">Spielplan <span aria-hidden="true">›</span></a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <main id="top">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="wrap hero__grid">
+                <div class="hero__text">
+                    <p class="hero__meta">
+                        <span>Solingen, NRW</span>
+                        <span>Saison 2026 / 27</span>
+                    </p>
+                    <div class="hero__badges">
+                        <span class="eyebrow">zdi-Science League 2026/2027</span>
+                    </div>
+                    <h1 aria-label="Multi Junior."><span class="type-target" data-text="Multi Junior." aria-hidden="true">Multi Junior.</span><span class="type-caret" aria-hidden="true"></span></h1>
+                    <p class="hero__tagline"><span class="sr-only">Eine Arena. Fünf Ideen. Ein Team.</span><span class="type-target type-target--tagline" data-text="Eine Arena. Fünf Ideen. Ein Team." aria-hidden="true">Eine Arena. Fünf Ideen. Ein Team.</span></p>
+                    <p class="hero__sub">
+                        Wir sind <strong>Multi Junior aus Solingen</strong> und bauen für die
+                        zdi-Science League eine <strong>MultiArena im Miniaturformat</strong> – einen
+                        Ort, an dem Sport, Kultur, Technik, Nachhaltigkeit und Miteinander
+                        zusammenkommen. Auf 1 × 1 Meter. Mit ganz viel Kopf, Herz und Klebeband.
+                    </p>
+                    <div class="hero__cta">
+                        <a href="#arena" class="btn btn--link">Die Arena ansehen <span aria-hidden="true">›</span></a>
+                        <a href="https://mint-community.de/scienceleague/" class="btn btn--link" target="_blank" rel="noopener noreferrer">Offizielle Liga <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="countdown glass" id="countdown" data-deadline="2026-11-18T00:00:00+01:00" aria-live="polite">
+                        <p class="countdown__label">Saisonstart in</p>
+                        <div class="countdown__grid">
+                            <div class="countdown__unit"><span id="cdD">0</span><small>Tage</small></div>
+                            <div class="countdown__unit"><span id="cdH">0</span><small>Std</small></div>
+                            <div class="countdown__unit"><span id="cdM">0</span><small>Min</small></div>
+                            <div class="countdown__unit"><span id="cdS">0</span><small>Sek</small></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__art" id="heroArt">
+                    <div class="hero__halo" aria-hidden="true"></div>
+                    <img src="img/arena-hero.svg" alt="Technische Draufsicht der geplanten MultiArena mit fünf Bereichen" width="520" height="520">
+                    <span class="float-chip float-chip--1"><strong>1 × 1 m</strong> Grundfläche</span>
+                    <span class="float-chip float-chip--2"><strong>5</strong> Themen</span>
+                    <span class="float-chip float-chip--3"><strong>1</strong> Team</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HORIZONTALE INFOS ===== -->
+        <section class="journey" id="infos" aria-labelledby="journeyTitle">
+            <div class="journey__sticky">
+                <div class="wrap journey__head">
+                    <div>
+                        <span class="eyebrow">Schnellüberblick</span>
+                        <h2 id="journeyTitle">Fünf Stationen. <em>Ein Team.</em></h2>
+                    </div>
+                    <p class="journey__hint hint--pin"><span class="journey__arrow" aria-hidden="true">↓</span> Scroll weiter – die Infos laufen nach rechts</p>
+                    <p class="journey__hint hint--swipe"><span class="journey__arrow" aria-hidden="true">→</span> Wische nach rechts für die nächste Info</p>
+                </div>
+                <div class="journey__viewport" id="journeyViewport">
+                    <div class="journey__track" id="journeyTrack">
+                        <article class="journey__panel glass tilt">
+                            <div class="journey__panel-top"><span class="journey__num">01</span><span class="chip chip--done">Erledigt</span></div>
+                            <h3>Angemeldet.</h3>
+                            <p>Seit dem <strong>5. November 2026</strong> ist Multi Junior offiziell für die Saison 2026/2027 dabei. Das Warten hat ein Ende – gebaut wird jetzt.</p>
+                            <a href="#updates" class="btn btn--link">Zum Logbuch <span aria-hidden="true">›</span></a>
+                        </article>
+                        <article class="journey__panel glass tilt">
+                            <div class="journey__panel-top"><span class="journey__num">02</span><span class="chip chip--plan">Konzept</span></div>
+                            <h3>Eine Idee. Fünf Themen.</h3>
+                            <p>Die <strong>MultiArena</strong> soll auf 1 × 1 Meter Sport, Kultur, Technik, Nachhaltigkeit und Miteinander verbinden. Alle Details sind Planung und entstehen im Laufe der Saison.</p>
+                            <a href="#projekt" class="btn btn--link">Zum Projekt <span aria-hidden="true">›</span></a>
+                        </article>
+                        <article class="journey__panel glass tilt">
+                            <div class="journey__panel-top"><span class="journey__num">03</span><span class="chip chip--next">Saison</span></div>
+                            <h3>Fünf Spieltage.</h3>
+                            <p>Vom <strong>18. November 2026</strong> bis voraussichtlich <strong>26. Juni 2027</strong>. Jeder Spieltag bringt eine neue Aufgabe – und einen ehrlichen Blogbeitrag von uns.</p>
+                            <a href="#spieltage" class="btn btn--link">Zum Spielplan <span aria-hidden="true">›</span></a>
+                        </article>
+                        <article class="journey__panel glass tilt">
+                            <div class="journey__panel-top"><span class="journey__num">04</span><span class="chip">Offiziell</span></div>
+                            <h3>Die Liga im Blick.</h3>
+                            <p>Alles Verbindliche kommt von der zdi-Community: Anmeldung, Saisonflyer, Jury und Regelwerk. Wir verlinken einfach direkt dorthin.</p>
+                            <div class="journey__mini-links">
+                                <a href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">Liga ↗</a>
+                                <a href="https://mint-community.de/anmeldung-zdi-science-league-2026-2027/" target="_blank" rel="noopener noreferrer">Anmeldung ↗</a>
+                                <a href="https://mint-community.de/wp-content/uploads/2026/09/zdi-Science-League_2026_2027_MultiArena.pdf" target="_blank" rel="noopener noreferrer">Flyer ↗</a>
+                                <a href="https://mint-community.de/science-league-jury/" target="_blank" rel="noopener noreferrer">Jury ↗</a>
+                            </div>
+                        </article>
+                        <article class="journey__panel glass tilt">
+                            <div class="journey__panel-top"><span class="journey__num">05</span><span class="chip chip--done">Kontakt</span></div>
+                            <h3>Schreib uns.</h3>
+                            <p>Fragen zur Arena, zum Team oder zu dieser Website? Eine E-Mail genügt – wir freuen uns über jede Nachricht.</p>
+                            <a class="btn btn--primary" href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt"><svg class="icon"><use href="#i-mail"></use></svg> E-Mail schreiben</a>
+                        </article>
+                    </div>
+                </div>
+                <div class="wrap journey__foot">
+                    <div class="journey__progress"><span id="journeyProgress"></span></div>
+                    <span class="journey__count">01 / 05</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJEKT ===== -->
+        <section class="section projekt" id="projekt">
+            <div class="wrap">
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Das Projekt</span>
+                    <h2>Alles an einem <em>Ort.</em></h2>
+                    <p class="section__lead">
+                        Die Aufgabe der Saison 2026/2027: Entwickelt und baut eine vielseitige Arena
+                        im Miniaturformat. Unser Konzept heißt <strong>MultiArena</strong> – ein kleiner
+                        Ort mit fünf großen Themen. Was am Ende wirklich entsteht, entscheiden wir
+                        Schritt für Schritt während der Saison.
+                    </p>
+                </div>
+                <div class="pillars">
+                    <article class="pillar glass tilt" style="--accent: var(--green); --d:0ms">
+                        <span class="pillar__icon"><svg class="icon"><use href="#i-ball"></use></svg></span>
+                        <h3>Sport</h3>
+                        <p>Spielfeld, Tribüne und Bewegungsfläche – hier wird gespielt, angefeuert und fair gewonnen.</p>
+                        <span class="pillar__tag">Bewegung</span>
+                    </article>
+                    <article class="pillar glass tilt" style="--accent: var(--violet); --d:60ms">
+                        <span class="pillar__icon"><svg class="icon"><use href="#i-flag"></use></svg></span>
+                        <h3>Kultur</h3>
+                        <p>Eine kleine Bühne für Musik, Kunst und Geschichten. Die Arena ist auch ein Ort für Ideen.</p>
+                        <span class="pillar__tag">Ausdruck</span>
+                    </article>
+                    <article class="pillar glass tilt" style="--accent: var(--blue); --d:120ms">
+                        <span class="pillar__icon"><svg class="icon"><use href="#i-chip"></use></svg></span>
+                        <h3>Technik</h3>
+                        <p>Sensorik, Licht, Display und ein smarter Spielstand. Technik, die man anfassen darf.</p>
+                        <span class="pillar__tag">Elektronik</span>
+                    </article>
+                    <article class="pillar glass tilt" style="--accent: var(--green); --d:180ms">
+                        <span class="pillar__icon"><svg class="icon"><use href="#i-leaf"></use></svg></span>
+                        <h3>Nachhaltigkeit</h3>
+                        <p>Solarmodule, recycelte Materialien und grüne Ecken – so wenig Ressourcen wie möglich.</p>
+                        <span class="pillar__tag">Zukunft</span>
+                    </article>
+                    <article class="pillar glass tilt" style="--accent: var(--pink); --d:240ms">
+                        <span class="pillar__icon"><svg class="icon"><use href="#i-people"></use></svg></span>
+                        <h3>Miteinander</h3>
+                        <p>Ein Platz zum Treffen, Reden und Füreinander-da-Sein. Die Mitte der Arena.</p>
+                        <span class="pillar__tag">Community</span>
+                    </article>
+                </div>
+                <p class="section__foot">
+                    <strong>Konzeptstand November 2026:</strong> Fünf Themen, ein Modell – so ist es geplant.
+                    Die konkreten Bausteine und Materialien legen wir im Laufe der Saison fest.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== ARENA ===== -->
+        <section class="section arena" id="arena">
+            <div class="wrap arena__grid">
+                <div class="arena__text">
+                    <span class="eyebrow">Die Arena</span>
+                    <h2>Klein gebaut.<br><em>Groß gedacht.</em></h2>
+                    <p class="section__lead section__lead--left">
+                        Die MultiArena ist unser Plan für einen kleinen Ort mit eigener Logik:
+                        fünf Bereiche, ein gemeinsamer Mittelpunkt und Technik, die den Betrieb
+                        zusammenhalten soll. Alle Details sind Konzept – noch keine fertigen Ergebnisse.
+                    </p>
+                    <ol class="arena__list">
+                        <li><span class="arena__num">01</span><div><h3>Modularer Grundriss</h3><p>Fünf steckbare Module auf 1 × 1 Meter – aufgebaut in Minuten, transportiert im Koffer.</p></div></li>
+                        <li><span class="arena__num">02</span><div><h3>Smarte Steuerung</h3><p>Mikrocontroller, Sensoren, LED-Licht und ein Display für Spielstand und Hinweise.</p></div></li>
+                        <li><span class="arena__num">03</span><div><h3>Grüne Energie</h3><p>Ein kleines Solarpanel und ein Akku versorgen Licht und Technik – sichtbar und erklärbar.</p></div></li>
+                        <li><span class="arena__num">04</span><div><h3>Platz für alle</h3><p>Breite Wege, eine Tribüne und eine offene Plaza: Die Arena lädt zum Mitmachen ein.</p></div></li>
+                    </ol>
+                    <div class="arena__pills">
+                        <span>Konzeptstand: November 2026</span><span>Maßstab 1 : 100 (geplant)</span><span>ca. 5 Module (geplant)</span>
+                    </div>
+                </div>
+                <div class="arena__art glass tilt">
+                    <img src="img/arena-scene.svg" alt="Illustration der MultiArena als Miniaturmodell mit Spielfeld, Bühne, Solarpanel und Bäumen" width="520" height="480">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BAUSTEINE ===== -->
+        <section class="section bausteine" id="bausteine">
+            <div class="wrap">
+                <div class="section__head">
+                    <span class="eyebrow">Die Bausteine</span>
+                    <h2>Sechs Bereiche. <em>Ein Modell.</em></h2>
+                    <p class="section__lead">
+                        Jedes Modul hat eine Aufgabe. Zusammen ergeben sie einen Ort, an dem man
+                        spielen, lernen, ausruhen und zusammenkommen kann. Die Aufteilung ist unser
+                        aktueller Plan – Details können sich im Laufe der Saison ändern.
+                    </p>
+                </div>
+                <div class="build-grid">
+                    <article class="build glass tilt" style="--accent: var(--green)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-field"></use></svg></span><span class="build__no">01</span></div><h3>Spielfeld &amp; Tribüne</h3><p>Der sportliche Kern: ein kompaktes Feld, zwei Tore und eine Tribüne mit Platz für kleine Fans.</p><ul class="build__tags"><li>Spielfeld</li><li>Tore</li><li>Tribüne</li></ul></article>
+                    <article class="build glass tilt" style="--accent: var(--violet)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-stage"></use></svg></span><span class="build__no">02</span></div><h3>Bühne &amp; Kulturraum</h3><p>Eine kleine Bühne mit Licht und Platz für Ausstellungen, Musik oder eine Rede zum Anpfiff.</p><ul class="build__tags"><li>Bühne</li><li>Licht</li><li>Galerie</li></ul></article>
+                    <article class="build glass tilt" style="--accent: var(--blue)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-screen"></use></svg></span><span class="build__no">03</span></div><h3>Werkstatt &amp; Technik-Lab</h3><p>Hier sitzt das Gehirn: Mikrocontroller, Kabel, Sensoren und ein Bildschirm für den Spielstand.</p><ul class="build__tags"><li>Sensorik</li><li>Display</li><li>Code</li></ul></article>
+                    <article class="build glass tilt" style="--accent: var(--teal)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-sprout"></use></svg></span><span class="build__no">04</span></div><h3>Energie &amp; grüne Ecke</h3><p>Solarpanel, Akku, Bäume und Beete: Der nachhaltige Teil der Arena ist sichtbar und erklärt sich fast von selbst.</p><ul class="build__tags"><li>Solar</li><li>Akku</li><li>Grün</li></ul></article>
+                    <article class="build glass tilt" style="--accent: var(--orange)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-plaza"></use></svg></span><span class="build__no">05</span></div><h3>Treffpunkt &amp; Plaza</h3><p>Bänke, Tische, ein Brunnen aus Kronkorken? Die Mitte der Arena gehört allen, die vorbeikommen.</p><ul class="build__tags"><li>Plaza</li><li>Bänke</li><li>Begegnung</li></ul></article>
+                    <article class="build glass tilt" style="--accent: var(--pink)"><div class="build__top"><span class="build__icon"><svg class="icon"><use href="#i-doc"></use></svg></span><span class="build__no">06</span></div><h3>Doku &amp; Blog</h3><p>Jeder Spieltag wird dokumentiert: Skizzen, Fotos, Fehler und Fortschritte. Ehrlich, nachvollziehbar, teilbar.</p><ul class="build__tags"><li>Blog</li><li>Fotos</li><li>Plan</li></ul></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SPIELTAGE ===== -->
+        <section class="section spieltage" id="spieltage">
+            <div class="wrap">
+                <div class="section__head">
+                    <span class="eyebrow">Der Rahmenspielplan</span>
+                    <h2>Fünf Spieltage. <em>Eine Saison.</em></h2>
+                    <p class="section__lead">
+                        Über fünf Spieltage entwickeln wir Schritt für Schritt unsere Arena und
+                        sammeln Punkte. Jede Frist zählt – und nach jedem Spieltag gibt es einen Blogbeitrag.
+                    </p>
+                </div>
+                <div class="season glass">
+                    <div class="season__top"><span>Saisonfortschritt</span><strong><span id="doneDays">0</span> / 5 Spieltage</strong></div>
+                    <div class="season__track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Saisonfortschritt"><span class="season__fill" id="seasonFill"></span></div>
+                    <p class="season__hint"><span class="pulse" aria-hidden="true"></span> <span id="seasonPhase">Aktuelle Phase: Saisonstart am 18. November 2026</span></p>
+                </div>
+                <ol class="days">
+                    <li class="day glass" style="--d:0ms"><div class="day__meta"><span class="day__no">Spieltag 01</span><span class="day__date">18.11. – 15.12.2026</span></div><div class="day__body"><div class="day__head"><h3>Ankommen &amp; Konzept</h3><span class="chip chip--next">Geplant</span></div><p>Wir schärfen die Idee, verteilen Rollen und legen den ersten Entwurf der MultiArena vor.</p><ul class="day__tasks"><li>Team &amp; Rollen</li><li>Konzeptskizze</li><li>Materialliste</li><li>Blogbeitrag</li></ul></div></li>
+                    <li class="day glass" style="--d:60ms"><div class="day__meta"><span class="day__no">Spieltag 02</span><span class="day__date">16.12.2026 – 12.02.2027</span></div><div class="day__body"><div class="day__head"><h3>Fundament &amp; Prototyp</h3><span class="chip">Geplant</span></div><p>Grundplatte, erste Module und die erste Technik. Abgabe ist diesmal an einem Freitag – wegen Karneval.</p><ul class="day__tasks"><li>Grundplatte</li><li>Modultest</li><li>Budgetplan</li><li>Dokumentation</li></ul></div></li>
+                    <li class="day glass" style="--d:120ms"><div class="day__meta"><span class="day__no">Spieltag 03</span><span class="day__date">10.02. – 13.04.2027</span></div><div class="day__body"><div class="day__head"><h3>Ausbau &amp; Details</h3><span class="chip">Geplant</span></div><p>Bühne, Tribüne, Grün und Licht: Die Arena wird bewohnbar und bekommt ihren Charakter.</p><ul class="day__tasks"><li>Ausbau</li><li>Elektronik</li><li>Licht &amp; Display</li><li>Blogbeitrag</li></ul></div></li>
+                    <li class="day glass" style="--d:180ms"><div class="day__meta"><span class="day__no">Spieltag 04</span><span class="day__date">14.04. – 25.05.2027</span></div><div class="day__body"><div class="day__head"><h3>Feinschliff &amp; Test</h3><span class="chip">Geplant</span></div><p>Alles wird zusammengeführt, getestet und für die Präsentation vorbereitet. Jetzt zählt jedes Detail.</p><ul class="day__tasks"><li>Integration</li><li>Testlauf</li><li>Präsentation</li><li>Doku final</li></ul></div></li>
+                    <li class="day day--final glass" style="--d:240ms"><div class="day__meta"><span class="day__no">Spieltag 05</span><span class="day__date">26.05. – vorauss. 26.06.2027</span></div><div class="day__body"><div class="day__head"><h3>Finale in Präsenz</h3><span class="chip chip--final">Finale</span></div><p>Die besten Teams präsentieren ihre Modelle vor Ort. Unser Ziel: mit der MultiArena dabei sein.</p><ul class="day__tasks"><li>Aufbau</li><li>Pitch</li><li>Jurygespräch</li><li>Feiern</li></ul></div></li>
+                </ol>
+                <p class="section__foot">
+                    Alle Termine laut Rahmenspielplan der zdi-Science League 2026/2027.
+                    Die konkreten Aufgaben werden jeweils zum Fristbeginn veröffentlicht.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== TEAM ===== -->
+        <section class="section team" id="team">
+            <div class="wrap">
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Das Team</span>
+                    <h2>Multi <em>Junior.</em></h2>
+                    <p class="section__lead">
+                        Multi Junior aus Solingen: ein Team, viele Aufgaben. Wir planen, bauen,
+                        programmieren, dokumentieren – und lernen dabei mindestens genauso viel
+                        wie die Arena kann.
+                    </p>
+                </div>
+                <div class="team-grid">
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--blue)"><svg class="icon"><use href="#i-shield"></use></svg></span><h3>Teamleitung &amp; Orga</h3><p>Behält den Überblick, verteilt Aufgaben und sorgt dafür, dass Fristen nicht zur Überraschung werden.</p><span class="member__role">Rolle 01</span></article>
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--green)"><svg class="icon"><use href="#i-tools"></use></svg></span><h3>Konstruktion &amp; Modellbau</h3><p>Sägt, klebt, druckt und schleift. Macht aus Skizzen eine Grundplatte und aus Ideen echte Module.</p><span class="member__role">Rolle 02</span></article>
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--violet)"><svg class="icon"><use href="#i-chip"></use></svg></span><h3>Technik &amp; Elektronik</h3><p>Kümmert sich um Strom, Sensoren, Licht und darum, dass nichts qualmt, wenn es leuchten soll.</p><span class="member__role">Rolle 03</span></article>
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--orange)"><svg class="icon"><use href="#i-code"></use></svg></span><h3>Code &amp; Daten</h3><p>Programmiert den Spielstand, die Sensoren und die kleine Logik hinter der Arena. Debugging inklusive.</p><span class="member__role">Rolle 04</span></article>
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--pink)"><svg class="icon"><use href="#i-pen"></use></svg></span><h3>Design &amp; Doku</h3><p>Gestaltet Plakate, Fotos und diese Website – und hält fest, was gebaut, verworfen und gelernt wurde.</p><span class="member__role">Rolle 05</span></article>
+                    <article class="member glass tilt"><span class="member__avatar" style="--accent: var(--teal)"><svg class="icon"><use href="#i-chat"></use></svg></span><h3>Kommunikation &amp; Blog</h3><p>Schreibt die Spieltagsbeiträge, hält Kontakt zur Liga und sorgt dafür, dass alle auf dem Stand sind.</p><span class="member__role">Rolle 06</span></article>
+                </div>
+                <div class="team__join glass">
+                    <div><h3>Namen und Fotos folgen.</h3><p>Dieses Raster zeigt unsere Aufgaben, nicht unsere Gesichter. Sobald das Team final steht, wird es hier persönlich. Bis dahin erreichst du uns direkt per E-Mail.</p></div>
+                    <div class="team__join-links">
+                        <a href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt" class="btn btn--primary">Schreib uns</a>
+                        <a href="#updates" class="btn btn--link">Zum Logbuch <span aria-hidden="true">›</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LOGBUCH ===== -->
+        <section class="section updates" id="updates">
+            <div class="wrap">
+                <div class="section__head">
+                    <span class="eyebrow">Unser Logbuch</span>
+                    <h2>Was bisher <em>passiert ist.</em></h2>
+                    <p class="section__lead">Hier sammeln wir Fortschritte, Rückschläge und kleine Siege. Nach jedem Spieltag kommt ein neuer Eintrag dazu – versprochen.</p>
+                </div>
+                <div class="log">
+                    <article class="log__item glass"><div class="log__date">05.11.2026</div><div class="log__body"><div class="log__head"><h3>Anmeldung abgeschickt</h3><span class="chip chip--done">Erledigt</span></div><p>Multi Junior ist offiziell für die zdi-Science League 2026/2027 angemeldet. Damit ist der Startschuss gefallen – jetzt beginnt die eigentliche Arbeit an der MultiArena.</p></div></article>
+                    <article class="log__item glass"><div class="log__date">05.11.2026</div><div class="log__body"><div class="log__head"><h3>Konzept und Website stehen</h3><span class="chip chip--done">Erledigt</span></div><p>Der erste Entwurf der MultiArena und diese Website sind online – bewusst als Konzept gekennzeichnet. Was daraus wird, entscheiden wir im Laufe der Saison.</p></div></article>
+                    <article class="log__item glass"><div class="log__date">18.11.2026</div><div class="log__body"><div class="log__head"><h3>Spieltag 1 startet</h3><span class="chip chip--next">Geplant</span></div><p>Kickoff der Saison. Die erste Aufgabe wird veröffentlicht – und wir starten mit Skizzen, Rollenverteilung und der ersten Materialliste.</p></div></article>
+                    <article class="log__item log__item--placeholder glass"><div class="log__date">Demnächst</div><div class="log__body"><div class="log__head"><h3>Dein nächstes Update</h3><span class="chip chip--ghost">Live-Logbuch</span></div><p>Nach jedem Spieltag ergänzen wir hier, was geklappt hat, was schiefging und was als Nächstes ansteht.</p></div></article>
+                </div>
+                <!--
+                    NEUEN LOGBUCH-EINTRAG SO EINBAUEN:
+                    Block kopieren, vor dem Platzhalter einsetzen, Datum/Titel/Status/Text anpassen.
+                    <article class="log__item glass">
+                        <div class="log__date">TT.MM.JJJJ</div>
+                        <div class="log__body"><div class="log__head"><h3>Titel des Updates</h3><span class="chip chip--done">Erledigt</span></div><p>Was ist passiert?</p></div>
+                    </article>
+                -->
+            </div>
+        </section>
+
+        <!-- ===== LIGA ===== -->
+        <section class="section liga" id="liga">
+            <div class="wrap">
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Die Liga</span>
+                    <h2>Was auf dem <em>Spiel</em> steht.</h2>
+                    <p class="section__lead">Die zdi-Science League ist ein Wettbewerb für Teams aus ganz NRW. Eine Jahresaufgabe, fünf Spieltage, eine Jury – und Sachpreise, die sich sehen lassen können.</p>
+                </div>
+                <div class="prizes">
+                    <article class="prize prize--1 glass"><span class="prize__rank">1. Platz</span><strong class="prize__amount">3.000 €</strong><span class="prize__sub">Sachpreis</span></article>
+                    <article class="prize prize--2 glass"><span class="prize__rank">2. Platz</span><strong class="prize__amount">2.000 €</strong><span class="prize__sub">Sachpreis</span></article>
+                    <article class="prize prize--3 glass"><span class="prize__rank">3. Platz</span><strong class="prize__amount">1.000 €</strong><span class="prize__sub">Sachpreis</span></article>
+                </div>
+                <p class="section__foot section__foot--prizes">Und keine Sorge: Leer ausgehen muss hier niemand. 😉</p>
+                <div class="facts">
+                    <div class="fact glass"><span class="fact__label">Unser Status</span><strong>Angemeldet</strong><span>seit 05.11.2026</span></div>
+                    <div class="fact glass"><span class="fact__label">Saisonstart</span><strong>18.11.2026</strong><span>1. Spieltag</span></div>
+                    <div class="fact glass"><span class="fact__label">Teams</span><strong>3+</strong><span>Mitglieder</span></div>
+                    <div class="fact glass"><span class="fact__label">Alter</span><strong>14–20</strong><span>Jahre (empfohlen)</span></div>
+                    <div class="fact glass"><span class="fact__label">Budget</span><strong>800 €</strong><span>Sachkosten</span></div>
+                    <div class="fact glass"><span class="fact__label">Finale</span><strong>Juni 2027</strong><span>in Präsenz</span></div>
+                </div>
+                <div class="official-links" aria-label="Offizielle Links der zdi-Science League">
+                    <a class="official-link glass tilt" href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer"><span class="official-link__label">Liga</span><strong>zdi-Science League</strong><span class="official-link__hint">Offizielle Startseite ↗</span></a>
+                    <a class="official-link glass tilt" href="https://mint-community.de/anmeldung-zdi-science-league-2026-2027/" target="_blank" rel="noopener noreferrer"><span class="official-link__label">Anmeldung</span><strong>Formular 2026/2027</strong><span class="official-link__hint">Für neue Teams ↗</span></a>
+                    <a class="official-link glass tilt" href="https://mint-community.de/wp-content/uploads/2026/09/zdi-Science-League_2026_2027_MultiArena.pdf" target="_blank" rel="noopener noreferrer"><span class="official-link__label">Flyer</span><strong>Saisonflyer (PDF)</strong><span class="official-link__hint">Termine &amp; Regeln ↗</span></a>
+                    <a class="official-link glass tilt" href="https://mint-community.de/science-league-jury/" target="_blank" rel="noopener noreferrer"><span class="official-link__label">Jury</span><strong>Wer bewertet?</strong><span class="official-link__hint">Die Jury im Überblick ↗</span></a>
+                </div>
+                <div class="fame glass">
+                    <div class="fame__head"><div><span class="eyebrow">Hall of Fame</span><h3>Die bisherigen Siegerteams</h3></div><p>Finale der vergangenen Saisons: DASA Dortmund.</p></div>
+                    <div class="fame__table" role="table" aria-label="Siegerteams vergangener Saisons">
+                        <div class="fame__row fame__row--head" role="row"><span role="columnheader">Saison</span><span role="columnheader">Team</span><span role="columnheader">Ort</span><span role="columnheader">Punkte</span></div>
+                        <div class="fame__row" role="row"><span role="cell">2025/26</span><span role="cell"><strong>Gerstengötter</strong></span><span role="cell">Engelskirchen</span><span role="cell">60,73</span></div>
+                        <div class="fame__row" role="row"><span role="cell">2024/25</span><span role="cell"><strong>GREMbots</strong></span><span role="cell">Moers</span><span role="cell">60,83</span></div>
+                        <div class="fame__row" role="row"><span role="cell">2023/24</span><span role="cell"><strong>Projekt Sandburg</strong></span><span role="cell">Münster</span><span role="cell">43,74</span></div>
+                        <div class="fame__row" role="row"><span role="cell">Pilot 2023</span><span role="cell"><strong>Hammer Engineers</strong></span><span role="cell">Hamm</span><span role="cell">Sieger</span></div>
+                    </div>
+                    <p class="fame__note">Die Aufgaben früherer Saisons: FoodConnect-Markt, Bürger:innen-Zentrum, Viertel der Zukunft und Inhouse-Farming. Dieses Jahr gehört die Arena uns.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== VERGLEICH ===== -->
+        <section class="section vergleich" id="vergleich">
+            <div class="wrap wrap--narrow">
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Der Unterschied</span>
+                    <h2>Mehr als ein <em>Modell.</em></h2>
+                    <p class="section__lead">Was die MultiArena von einer klassischen Modell-Arena unterscheidet – zumindest in unserem Kopf und hoffentlich bald auf der Grundplatte.</p>
+                </div>
+                <div class="compare glass">
+                    <div class="compare__row compare__row--head"><span>Merkmal</span><span class="compare__us">MultiArena (geplant)</span><span>Klassisches Modell</span></div>
+                    <div class="compare__row"><span>Fünf Themen an einem Ort</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="no" aria-label="Nein">–</span></div>
+                    <div class="compare__row"><span>Modular &amp; erweiterbar</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="no" aria-label="Nein">–</span></div>
+                    <div class="compare__row"><span>Eigene Energieversorgung</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="no" aria-label="Nein">–</span></div>
+                    <div class="compare__row"><span>Digitales Spielstand-Display</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="no" aria-label="Nein">–</span></div>
+                    <div class="compare__row"><span>Blog &amp; offene Dokumentation</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="no" aria-label="Nein">–</span></div>
+                    <div class="compare__row"><span>Von einem Team gebaut</span><span class="compare__us"><span class="yes" aria-label="Ja">✓</span></span><span class="yes" aria-label="Ja">✓</span></div>
+                </div>
+                <p class="section__foot">Unsere eigene Gegenüberstellung – keine offizielle Bewertung der Liga. Die Häkchen beschreiben unser Zielbild: geplante Eigenschaften, keine fertigen Ergebnisse.</p>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ===== -->
+        <section class="section faq" id="faq">
+            <div class="wrap wrap--narrow">
+                <div class="section__head section__head--center">
+                    <span class="eyebrow">Gut zu wissen</span>
+                    <h2>Fragen &amp; <em>Antworten.</em></h2>
+                    <p class="section__lead">Die wichtigsten Regeln der zdi-Science League – kurz zusammengefasst. Verbindlich ist immer das offizielle Regelwerk.</p>
+                </div>
+                <div class="faq__list">
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Was ist die Aufgabe in dieser Saison?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Wir entwickeln und bauen eine vielseitige Arena im Miniaturformat (max. 1 × 1 m). Sie soll Sport, Kultur, Technik, Nachhaltigkeit und gemeinschaftliches Miteinander an einem Ort verbinden. Der Fantasie sind dabei kaum Grenzen gesetzt – nur die Grundfläche.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wer beurteilt unsere Arbeiten?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Eine Jury aus Expert:innen aus Wirtschaft und Bildung. Nach jedem Spieltag bewertet sie die Qualität der Teilaufgaben und die verpflichtende Dokumentation (Blogbeitrag). Den Bewertungsbogen bekommen die Teams vorab zu sehen. Für besondere Kreativität können zusätzliche Punkte vergeben werden.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wer betreut unser Team?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Empfohlen ist eine Mentor:in – ähnlich einer Trainer:in im Sportverein. Das kann jede volljährige Person sein: Studierende, Auszubildende, Mitarbeitende in Schülerlaboren, Eltern oder andere Interessierte. Mehrere Mentor:innen sind erlaubt. Sie beraten, bauen aber nicht selbst mit.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wo arbeiten wir an unserem Projekt?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Grundsätzlich dort, wo das Team gut arbeiten kann – zum Beispiel in der Schule, in einem Verein oder in einem zdi-Schüler:innenlabor. Die Einreichungen erfolgen über die Plattform, der finale Spieltag findet in Präsenz statt.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wer darf mitmachen?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Teams aus Nordrhein-Westfalen mit mindestens drei Mitgliedern. Empfohlen ist ein Alter zwischen 14 und 20 Jahren; Wohnsitz oder Schule sollte in NRW liegen. Nach oben gibt es keine feste Grenze – wichtig ist, dass alle genug zu tun haben. Das Team sollte gemeinsam an einem Spieltag arbeiten und nicht aufgeteilt werden.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wie viel Budget haben wir?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Für Sachkosten stehen über die gesamte Saison maximal 800 Euro zur Verfügung. Die Teams entscheiden selbst, wie sie das Geld einsetzen. Zu jedem Spieltag muss eine Preiskalkulation eingereicht werden. Auch Geschenke, Sponsoring und andere Zuwendungen zählen zum Budget.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wie läuft die Einreichung ab?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Ergebnisse und Dokumentation müssen innerhalb der Spieltagsfrist eingereicht werden. Was danach verändert wird, zählt nicht. Bei verspäteter Abgabe drohen Punktabzüge. Die Entscheidung über die Punkte liegt bei der Jury.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Was passiert bei Punktgleichheit?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Dann entscheidet eine Zusatzaufgabe am Tag der Abschlussveranstaltung. Daran müssen alle anwesenden Teammitglieder mitwirken; die Mentor:innen haben nur eine beratende Rolle. Das Team mit der besten Bewertung gewinnt die Saison.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Ist Multi Junior schon angemeldet?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Ja. Wir haben unsere Anmeldung am 5. November 2026 abgeschickt und sind für die Saison 2026/2027 dabei. Die offizielle Startliste und alle verbindlichen Angaben findest du auf der <a href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">zdi-Community-Plattform</a>.</p></div></div></div>
+                    <div class="faq__item glass"><button class="faq__q" type="button" aria-expanded="false"><span>Wie erreiche ich das Team?</span><span class="faq__icon" aria-hidden="true"></span></button><div class="faq__a"><div><p>Am schnellsten per E-Mail an <a href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt">multijunior@proton.me</a>. Fragen zur Liga beantwortet das Organisationsteam unter <a href="mailto:scienceleague@mint-community.de?subject=Science%20League%20%7C%20Fragen">scienceleague@mint-community.de</a>.</p></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA / KONTAKT ===== -->
+        <section class="cta" id="kontakt">
+            <div class="wrap">
+                <div class="cta__card glass tilt">
+                    <span class="eyebrow">Es geht los</span>
+                    <h2>Euer Team. Eure Ideen.<br><em>Unsere Arena.</em></h2>
+                    <p><strong>Multi Junior ist für die Saison 2026/2027 angemeldet.</strong> Ab dem 18. November 2026 wird gebaut, dokumentiert und an fünf Spieltagen um Punkte gespielt. Fragen, Ideen oder Lust mitzumachen? Schreib uns.</p>
+                    <div class="cta__btns">
+                        <a class="btn btn--primary" href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt"><svg class="icon"><use href="#i-mail"></use></svg> E-Mail an Multi Junior</a>
+                        <a class="btn btn--ghost" href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">Zur zdi-Science League ↗</a>
+                    </div>
+                    <div class="contact-grid">
+                        <a class="contact-card glass" href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt"><span class="contact-card__label">Team</span><strong>multijunior@proton.me</strong><span class="contact-card__hint">Projekt, Arena, Website &amp; Mitmachen</span></a>
+                        <a class="contact-card glass" href="mailto:scienceleague@mint-community.de?subject=Science%20League%20%7C%20Fragen"><span class="contact-card__label">Liga</span><strong>scienceleague@mint-community.de</strong><span class="contact-card__hint">Allgemeine Fragen zur zdi-Science League</span></a>
+                        <a class="contact-card glass" href="mailto:mancarella@matrix-gruppe.de?subject=Science%20League%20%7C%20Fragen"><span class="contact-card__label">Organisation</span><strong>mancarella@matrix-gruppe.de</strong><span class="contact-card__hint">Offizielle Fragen – Betreff „Science League | Fragen“</span></a>
+                    </div>
+                    <p class="cta__note">Offizielle Fragen gehen an <a href="mailto:mancarella@matrix-gruppe.de?subject=Science%20League%20%7C%20Fragen">mancarella@matrix-gruppe.de</a> oder <a href="mailto:haefner@matrix-gruppe.de?subject=Science%20League%20%7C%20Fragen">haefner@matrix-gruppe.de</a> – bitte mit Teamnamen und eigener Rolle. Verbindlich sind die Angaben der <a href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">offiziellen Liga-Seite</a>.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#top" class="footer__logo"><img src="img/multi-mark.svg" alt="" width="28" height="28"><span>Multi&nbsp;Junior</span></a>
+                    <p>Eine kleine Arena. Fünf große Themen. Ein Team aus Solingen.</p>
+                    <p class="footer__status"><span class="footer__status-dot" aria-hidden="true"></span>Für 2026/2027 angemeldet</p>
+                </div>
+                <div class="footer__cols">
+                    <div class="footer__col"><h3>Projekt</h3><a href="#infos">Infos</a><a href="#projekt">Die Idee</a><a href="#arena">Die Arena</a><a href="#bausteine">Bausteine</a><a href="#vergleich">Vergleich</a></div>
+                    <div class="footer__col"><h3>Saison</h3><a href="#spieltage">Spieltage</a><a href="#updates">Logbuch</a><a href="#liga">Liga &amp; Preise</a><a href="#faq">FAQ</a></div>
+                    <div class="footer__col"><h3>Team</h3><a href="#team">Rollen</a><a href="#updates">Fortschritte</a><a href="#kontakt">Kontakt</a><a href="mailto:multijunior@proton.me?subject=Multi%20Junior%20%7C%20Kontakt">E-Mail</a></div>
+                    <div class="footer__col"><h3>Offiziell</h3><a href="https://mint-community.de/scienceleague/" target="_blank" rel="noopener noreferrer">zdi-Science League ↗</a><a href="https://mint-community.de/anmeldung-zdi-science-league-2026-2027/" target="_blank" rel="noopener noreferrer">Anmeldung 2026/2027 ↗</a><a href="https://mint-community.de/wp-content/uploads/2026/09/zdi-Science-League_2026_2027_MultiArena.pdf" target="_blank" rel="noopener noreferrer">Saisonflyer (PDF) ↗</a><a href="https://mint-community.de/science-league-jury/" target="_blank" rel="noopener noreferrer">Jury ↗</a><a href="#faq">Regelwerk-Hinweise</a></div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Team Multi Junior, Solingen. Diese Website ist ein eigenes Teamprojekt und kein offizielles Angebot der zdi-Science League.</p>
+                <p>Angaben zur Liga nach bestem Wissen, Stand 5. November 2026. Verbindlich sind die offiziellen Informationen der zdi-Community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top glass" id="toTop" type="button" aria-label="Nach oben"><svg class="icon"><use href="#i-ball"></use></svg></button>
+
+    <script src="js/main.js?v=2026-12e"></script>
+</body>
+</html>

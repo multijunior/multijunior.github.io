@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img" aria-labelledby="sceneTitle sceneDesc">
+  <title id="sceneTitle">Die MultiArena als Miniaturmodell</title>
+  <desc id="sceneDesc">Eine kleine Arena auf einer Grundplatte: Spielfeld, Bühne, Solarpanel, Bäume, Anzeigetafel und Menschen.</desc>
+
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#2997ff" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#22c55e" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset="1" stop-color="#e4edf8"/>
+    </linearGradient>
+    <linearGradient id="fieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6fd39b"/>
+      <stop offset="1" stop-color="#34a468"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- Lichtstimmung -->
+  <ellipse cx="260" cy="250" rx="240" ry="200" fill="url(#bgGlow)"/>
+
+  <!-- Schatten -->
+  <ellipse cx="260" cy="378" rx="178" ry="20" fill="#000000" opacity="0.45" filter="url(#soft)"/>
+
+  <!-- Plattform -->
+  <g>
+    <path d="M52 250 L52 268 L260 368 L260 350 Z" fill="#b9c7da"/>
+    <path d="M260 350 L468 250 L468 268 L260 368 Z" fill="#cfdaea"/>
+    <path d="M260 150 L468 250 L260 350 L52 250 Z" fill="url(#topSurface)" stroke="#d3dfee" stroke-width="1.5"/>
+    <path d="M52 250 L260 350 L468 250" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- Wege -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" opacity="0.6">
+    <path d="M188 238 C216 258 232 278 252 292" stroke-width="10"/>
+    <path d="M300 246 C322 268 330 286 322 306" stroke-width="8"/>
+    <path d="M262 240 V306" stroke-width="7"/>
+  </g>
+
+  <!-- Spielfeld -->
+  <g>
+    <ellipse cx="258" cy="286" rx="90" ry="40" fill="url(#fieldGrad)"/>
+    <ellipse cx="258" cy="286" rx="75" ry="31" fill="#8fe0b2" opacity="0.95"/>
+    <g fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.75">
+      <ellipse cx="258" cy="286" rx="75" ry="31"/>
+      <ellipse cx="258" cy="286" rx="44" ry="17"/>
+      <path d="M258 255v62"/>
+    </g>
+    <rect x="182" y="279" width="4" height="14" rx="2" fill="#ffffff" opacity="0.9"/>
+    <rect x="330" y="279" width="4" height="14" rx="2" fill="#ffffff" opacity="0.9"/>
+  </g>
+
+  <!-- Bühne -->
+  <g>
+    <path d="M155 212 L200 193 L235 208 L190 227 Z" fill="#c4b2fa"/>
+    <path d="M155 212 L190 227 L190 247 L155 232 Z" fill="#8b5cf6"/>
+    <path d="M190 227 L235 208 L235 228 L190 247 Z" fill="#7439e0"/>
+    <path d="M155 212 L190 227 L235 208" fill="none" stroke="#e6dcff" stroke-width="1.5"/>
+    <g fill="#fbbf24">
+      <circle cx="169" cy="205" r="3.2"/>
+      <circle cx="191" cy="196" r="3.2"/>
+      <circle cx="213" cy="201" r="3.2"/>
+    </g>
+    <path d="M169 208 L179 220 M191 199 L194 218 M213 204 L203 222" stroke="#fbbf24" stroke-width="1.3" opacity="0.35"/>
+    <circle cx="171" cy="228" r="2.8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="207" cy="220" r="2.8" fill="#ffffff" opacity="0.8"/>
+  </g>
+
+  <!-- Anzeigetafel -->
+  <g>
+    <path d="M269 240 V208" stroke="#8fa3ba" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="244" y="176" width="50" height="32" rx="5" fill="#122c46" stroke="#3d7cb0" stroke-width="1.6"/>
+    <rect x="249" y="182" width="17" height="5" rx="1.5" fill="#4ade80"/>
+    <rect x="270" y="182" width="19" height="5" rx="1.5" fill="#4ade80" opacity="0.55"/>
+    <rect x="249" y="191" width="28" height="4" rx="1.5" fill="#93c5fd" opacity="0.8"/>
+    <rect x="249" y="199" width="11" height="4" rx="1.5" fill="#93c5fd" opacity="0.5"/>
+    <circle cx="290" cy="180" r="2" fill="#fbbf24"/>
+  </g>
+
+  <!-- Solarpanel -->
+  <g transform="translate(300 210) rotate(-4)">
+    <rect x="0" y="0" width="30" height="22" rx="3" fill="#7cc4ff" stroke="#b9e0ff" stroke-width="1.4"/>
+    <rect x="34" y="0" width="30" height="22" rx="3" fill="#7cc4ff" stroke="#b9e0ff" stroke-width="1.4"/>
+    <path d="M0 11h64M15 0v22M49 0v22" stroke="#ffffff" stroke-width="1" opacity="0.45"/>
+  </g>
+  <path d="M332 232v14" stroke="#9fb2c8" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Bäume -->
+  <g>
+    <rect x="114" y="252" width="7" height="22" rx="3.5" fill="#8a5a34"/>
+    <circle cx="118" cy="240" r="18" fill="#4aa76b"/>
+    <circle cx="106" cy="249" r="11" fill="#5cb87d"/>
+    <circle cx="129" cy="249" r="10" fill="#3d9660"/>
+  </g>
+  <g>
+    <rect x="422" y="258" width="7" height="10" rx="3.5" fill="#8a5a34"/>
+    <circle cx="426" cy="249" r="11" fill="#4aa76b"/>
+    <circle cx="418" cy="255" r="7" fill="#5cb87d"/>
+    <circle cx="433" cy="255" r="6" fill="#3d9660"/>
+  </g>
+
+  <!-- Treffpunkt / Plaza -->
+  <g>
+    <circle cx="260" cy="318" r="10" fill="#bfe3f7" stroke="#8cc9e8" stroke-width="1.4"/>
+    <circle cx="260" cy="318" r="4" fill="#6fb6dd"/>
+    <g fill="#e0a86e">
+      <rect x="220" y="320" width="24" height="4.5" rx="2.2"/>
+      <rect x="220" y="327" width="24" height="3.5" rx="1.8"/>
+      <rect x="276" y="320" width="24" height="4.5" rx="2.2"/>
+      <rect x="276" y="327" width="24" height="3.5" rx="1.8"/>
+    </g>
+  </g>
+
+  <!-- Menschen -->
+  <g>
+    <g transform="translate(222 296)">
+      <circle cx="0" cy="0" r="3.4" fill="#f4c9a4"/>
+      <rect x="-3.2" y="3.2" width="6.4" height="10" rx="3.2" fill="#f08a5d"/>
+    </g>
+    <g transform="translate(244 302)">
+      <circle cx="0" cy="0" r="3.2" fill="#f4c9a4"/>
+      <rect x="-3" y="3" width="6" height="9" rx="3" fill="#5aa9e6"/>
+    </g>
+    <g transform="translate(298 300)">
+      <circle cx="0" cy="0" r="3.2" fill="#f4c9a4"/>
+      <rect x="-3" y="3" width="6" height="9" rx="3" fill="#8b5cf6"/>
+    </g>
+    <g transform="translate(326 310)">
+      <circle cx="0" cy="0" r="3.2" fill="#f4c9a4"/>
+      <rect x="-3" y="3" width="6" height="9" rx="3" fill="#4caf7d"/>
+    </g>
+    <g transform="translate(190 300)">
+      <circle cx="0" cy="0" r="3.2" fill="#f4c9a4"/>
+      <rect x="-3" y="3" width="6" height="9" rx="3" fill="#fbbf24"/>
+    </g>
+    <g transform="translate(342 300)">
+      <circle cx="0" cy="0" r="3" fill="#f4c9a4"/>
+      <rect x="-2.8" y="2.8" width="5.6" height="8.5" rx="2.8" fill="#f472b6"/>
+    </g>
+  </g>
+
+  <!-- Funkeln -->
+  <g fill="#ffd60a">
+    <path transform="translate(72 146) scale(0.8)" d="M0 -11 C2 -4 4 -2 11 0 C4 2 2 4 0 11 C-2 4 -4 2 -11 0 C-4 -2 -2 -4 0 -11 Z"/>
+    <path transform="translate(454 148) scale(0.55)" d="M0 -11 C2 -4 4 -2 11 0 C4 2 2 4 0 11 C-2 4 -4 2 -11 0 C-4 -2 -2 -4 0 -11 Z"/>
+    <path transform="translate(470 330) scale(0.4)" d="M0 -11 C2 -4 4 -2 11 0 C4 2 2 4 0 11 C-2 4 -4 2 -11 0 C-4 -2 -2 -4 0 -11 Z"/>
+  </g>
+
+  <!-- Maßangabe -->
+  <g stroke="#7f8b9c" stroke-width="1.2" fill="none" stroke-dasharray="4 5">
+    <path d="M92 414h336"/>
+    <path d="M92 407v14M428 407v14"/>
+  </g>
+  <text x="260" y="440" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="0.6" fill="#8b93a3">1 × 1 m · fünf Bereiche · ein Team</text>
+</svg>
